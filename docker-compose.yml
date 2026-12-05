@@ -1,0 +1,8 @@
+
+services:
+  prediction:
+    image: ashmalfatima/cicd-build-prediction:latest
+    container_name: cicd-prediction
+    volumes:
+      - ./test/input:/input/data
+      - ./test/output:/output
